@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java:*)",
+      "Bash(mvn:*)",
+      "Bash(mysql:*)",
+      "Bash(redis-server:*)",
+      "Bash(where:*)",
+      "Bash(test:*)"
+    ]
+  }
+}
